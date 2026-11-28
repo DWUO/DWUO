@@ -11,16 +11,15 @@
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Python, C, HTML, CSS, JavaScript, Bash / Shell Scripting |
-| **Tools** | Git, GitHub, VS Code, Linux Terminal |
+| **Tools** | Git, GitHub, VS Code, Linux Terminal, `curl` |
 | **Concepts** | File Systems, Process Management, REST APIs, Markdown, SQL |
 | **Coding Profiles** | [HackerRank (`anmol_trivedi_ai`)](https://www.hackerrank.com/profile/anmol_trivedi_ai) \| [LeetCode (`dwuo`)](https://leetcode.com/u/dwuo/) |
 
 ## Featured Projects
 
+- **[Developer Portfolio & CSE103 Lab](https://github.com/DWUO/developer-portfolio)** ([Live Site](https://dwuo.github.io/developer-portfolio)) — Central portfolio index, Git workflows, Bash system reporting, Python GitHub REST API CLI, technical resume (`my_resume_v1.pdf`), 6-semester learning roadmap, and coding progress tracker
 - **[Sahayak](https://github.com/DWUO/sahayak)** — Campus health and security shield web application built with React, HTML, CSS, JavaScript, SQL, and Supabase
 - **[YouTube Clone](https://github.com/DWUO/Web-dev/tree/main/html%20css/YouTube-clone)** — Static YouTube homepage UI built with semantic HTML and CSS
-- **[CSE103 Lab — LAB 3](https://github.com/DWUO/cse103-lab-LAB3)** — Git workflows, Linux shell scripting, REST API interaction, and Markdown documentation
-- **[Developer Portfolio](https://github.com/DWUO/developer-portfolio)** — Central repository index, 6-semester learning roadmap, progress tracker, and GitHub Pages site
 
 ## Currently Working On
 
