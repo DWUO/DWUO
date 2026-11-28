@@ -17,7 +17,7 @@
 
 ## Featured Projects
 
-- **[Developer Portfolio & CSE103 Lab](https://github.com/DWUO/developer-portfolio)** ([Live Site](https://dwuo.github.io/developer-portfolio)) — Central portfolio index, Git workflows, Bash system reporting, Python GitHub REST API CLI, technical resume (`my_resume_v1.pdf`), 6-semester learning roadmap, and coding progress tracker
+- **[Developer Portfolio & CSE103 Lab](https://github.com/DWUO/developer-portfolio-)** ([Live Site](https://dwuo.github.io/developer-portfolio-)) — Central portfolio index, Git workflows, Bash system reporting, Python GitHub REST API CLI, technical resume (`my_resume_v1.pdf`), 6-semester learning roadmap, and coding progress tracker
 - **[Sahayak](https://github.com/DWUO/sahayak)** — Campus health and security shield web application built with React, HTML, CSS, JavaScript, SQL, and Supabase
 - **[YouTube Clone](https://github.com/DWUO/Web-dev/tree/main/html%20css/YouTube-clone)** — Static YouTube homepage UI built with semantic HTML and CSS
 
@@ -27,6 +27,6 @@
 
 ## Connect With Me
 
-- **Portfolio Website:** https://dwuo.github.io/developer-portfolio
+- **Portfolio Website:** https://dwuo.github.io/developer-portfolio-
 - **LinkedIn:** https://www.linkedin.com/in/anmol-trivedi-ai/
 - **Email:** anmol.trivedi.ai@gmail.com
