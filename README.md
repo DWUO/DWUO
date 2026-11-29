@@ -18,7 +18,7 @@
 ## Featured Projects
 
 - **[DeveloperPortfolio (CSE103 Capstone)](https://github.com/DWUO/DeveloperPortfolio)** ([Live Site](https://dwuo.github.io/DeveloperPortfolio/)) — Linux system profile, Bash automation (`sysinfo.sh`, `backup.sh`), REST API interaction, ATS technical resume, 6-semester learning roadmap, and GitHub Pages site
-- **[Developer Portfolio & Lab 3](https://github.com/DWUO/developer-portfolio-)** ([Live Site](https://dwuo.github.io/developer-portfolio-/)) — Portfolio index, Python GitHub REST API CLI, unit tests, and progress tracker
+- **[Developer Portfolio & Lab 3](https://github.com/DWUO/developer-portfolio-)** ([Live Site]((https://dwuo.github.io/DeveloperPortfolio/))) — Portfolio index, Python GitHub REST API CLI, unit tests, and progress tracker
 - **[Sahayak](https://github.com/DWUO/sahayak)** — Campus health and security shield web application built with React, HTML, CSS, JavaScript, SQL, and Supabase
 - **[YouTube Clone](https://github.com/DWUO/Web-dev/tree/main/html%20css/YouTube-clone)** — Static YouTube homepage UI built with semantic HTML and CSS
 
