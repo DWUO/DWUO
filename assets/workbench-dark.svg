@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-label="Arcane Arsenal and Grimoire Orbit Workbench">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pulse { animation: p 2.5s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <!-- Left Plate: Arcane Arsenal -->
+  <rect x="1" y="1" width="430" height="230" rx="10" fill="#0f131d" stroke="#232938" stroke-width="1.2" />
+  <rect x="22" y="1" width="44" height="2.5" rx="1.2" fill="#e63956" />
+  <circle cx="11.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="11.0" cy="221.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="221.0" r="1.8" fill="#f5b841" opacity="0.65" />
+
+  <circle cx="26" cy="27" r="3.2" fill="#4de8d4" class="pulse" />
+  <text x="36" y="30.5" class="mono" font-size="10.5" fill="#938c80" letter-spacing="1.1">05 // ARCANE ARSENAL</text>
+  <text x="410" y="30.5" text-anchor="end" class="mono" font-size="10" fill="#f5b841">MANA SYNC</text>
+  
+  <g>
+    <text x="22" y="66" class="sans" font-size="13" font-weight="600" fill="#ede6d8">Python</text>
+    <text x="22" y="78" class="mono" font-size="9.5" fill="#938c80">automation &amp; cli</text>
+    <rect x="188" y="58" width="210" height="8" rx="4" fill="#05060b" stroke="#232938" stroke-width="0.9" />
+    <rect x="189" y="59" width="184.8" height="6" rx="3" fill="#e63956" opacity="0.88">
+      <animate attributeName="width" values="184.8;192.8;170.8;184.8" dur="3.20s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="372.8" cy="62" r="3.2" fill="#ffe28a">
+      <animate attributeName="cx" values="372.8;380.8;358.8;372.8" dur="3.20s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <g>
+    <text x="22" y="98" class="sans" font-size="13" font-weight="600" fill="#ede6d8">JavaScript</text>
+    <text x="22" y="110" class="mono" font-size="9.5" fill="#938c80">interactive web</text>
+    <rect x="188" y="90" width="210" height="8" rx="4" fill="#05060b" stroke="#232938" stroke-width="0.9" />
+    <rect x="189" y="91" width="172.2" height="6" rx="3" fill="#f5b841" opacity="0.88">
+      <animate attributeName="width" values="172.2;180.2;158.2;172.2" dur="3.65s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="360.2" cy="94" r="3.2" fill="#ffe28a">
+      <animate attributeName="cx" values="360.2;368.2;346.2;360.2" dur="3.65s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <g>
+    <text x="22" y="130" class="sans" font-size="13" font-weight="600" fill="#ede6d8">HTML &amp; CSS</text>
+    <text x="22" y="142" class="mono" font-size="9.5" fill="#938c80">ui &amp; layout craft</text>
+    <rect x="188" y="122" width="210" height="8" rx="4" fill="#05060b" stroke="#232938" stroke-width="0.9" />
+    <rect x="189" y="123" width="189.0" height="6" rx="3" fill="#4de8d4" opacity="0.88">
+      <animate attributeName="width" values="189.0;197.0;175.0;189.0" dur="4.10s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="377.0" cy="126" r="3.2" fill="#ffe28a">
+      <animate attributeName="cx" values="377.0;385.0;363.0;377.0" dur="4.10s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <g>
+    <text x="22" y="162" class="sans" font-size="13" font-weight="600" fill="#ede6d8">C</text>
+    <text x="22" y="174" class="mono" font-size="9.5" fill="#938c80">systems &amp; logic</text>
+    <rect x="188" y="154" width="210" height="8" rx="4" fill="#05060b" stroke="#232938" stroke-width="0.9" />
+    <rect x="189" y="155" width="155.4" height="6" rx="3" fill="#8c6bff" opacity="0.88">
+      <animate attributeName="width" values="155.4;163.4;141.4;155.4" dur="4.55s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="343.4" cy="158" r="3.2" fill="#ffe28a">
+      <animate attributeName="cx" values="343.4;351.4;329.4;343.4" dur="4.55s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <g>
+    <text x="22" y="194" class="sans" font-size="13" font-weight="600" fill="#ede6d8">Web Dev</text>
+    <text x="22" y="206" class="mono" font-size="9.5" fill="#938c80">full-stack apps</text>
+    <rect x="188" y="186" width="210" height="8" rx="4" fill="#05060b" stroke="#232938" stroke-width="0.9" />
+    <rect x="189" y="187" width="178.5" height="6" rx="3" fill="#ff7a92" opacity="0.88">
+      <animate attributeName="width" values="178.5;186.5;164.5;178.5" dur="5.00s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="366.5" cy="190" r="3.2" fill="#ffe28a">
+      <animate attributeName="cx" values="366.5;374.5;352.5;366.5" dur="5.00s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Right Plate: In Orbit / Grimoire -->
+  <rect x="449" y="1" width="430" height="230" rx="10" fill="#0f131d" stroke="#232938" stroke-width="1.2" />
+  <rect x="470" y="1" width="44" height="2.5" rx="1.2" fill="#f5b841" />
+  <circle cx="459.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="869.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="459.0" cy="221.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="869.0" cy="221.0" r="1.8" fill="#f5b841" opacity="0.65" />
+
+  <circle cx="474" cy="27" r="3.2" fill="#ff7a92" class="pulse" />
+  <text x="484" y="30.5" class="mono" font-size="10.5" fill="#938c80" letter-spacing="1.1">06 // GRIMOIRE ORBIT</text>
+
+  <text x="470" y="66" class="sans" font-size="19" font-weight="700" fill="#ede6d8">surpassing my limits</text>
+
+  <text x="470" y="96" class="mono" font-size="10" fill="#f5b841">FORGING</text>
+  <text x="470" y="111" class="sans" font-size="12.5" fill="#938c80">campus-sahayak &amp; web apps</text>
+
+  <text x="470" y="138" class="mono" font-size="10" fill="#4de8d4">GRIMOIRE</text>
+  <text x="470" y="153" class="sans" font-size="12.5" fill="#938c80">python, c &amp; cs fundamentals</text>
+
+  <text x="470" y="180" class="mono" font-size="10" fill="#ff7a92">black clover × cosmos &lt;3</text>
+  <text x="470" y="206" class="mono" font-size="9.5" fill="#938c80">STATUS: <tspan fill="#4de8d4">ACTIVE</tspan> · OPEN TO COLLAB</text>
+
+  <!-- Orrery Viewport -->
+  <rect x="700" y="36" width="162" height="168" rx="8" fill="#05060b" stroke="#592638" stroke-width="1" />
+  
+  <!-- Rotating outer rune ring -->
+  <g>
+    <circle cx="781.0" cy="120.0" r="60" fill="none" stroke="#f5b841" stroke-width="1" stroke-dasharray="5 4" opacity="0.6" />
+    <circle cx="781.0" cy="120.0" r="50" fill="none" stroke="#e63956" stroke-width="1.1" opacity="0.5" />
+    <animateTransform attributeName="transform" type="rotate" from="0 781.0 120.0" to="360 781.0 120.0" dur="26s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Counter-rotating arcane star seal -->
+  <g opacity="0.7">
+    <polygon points="781.0,78.0 805.7,154.0 741.1,107.0 820.9,107.0 756.3,154.0" fill="none" stroke="#4de8d4" stroke-width="1.1" />
+    <animateTransform attributeName="transform" type="rotate" from="360 781.0 120.0" to="0 781.0 120.0" dur="18s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Crossed Twin Astral Blades -->
+  <g transform="translate(781.0, 120.0)">
+    <g transform="rotate(35)">
+      <path d="M 0 -36 L 4.5 -24 L 4 18 L -4 18 L -4.5 -24 Z" fill="#f4f7ff" stroke="#f5b841" stroke-width="0.6" />
+      <rect x="-9" y="17" width="18" height="3" rx="1" fill="#e63956" />
+      <rect x="-2" y="20" width="4" height="10" fill="#f5b841" />
+    </g>
+    <g transform="rotate(-35)">
+      <path d="M 0 -36 L 4.5 -24 L 4 18 L -4 18 L -4.5 -24 Z" fill="#1b1d29" stroke="#ff7a92" stroke-width="0.8" />
+      <rect x="-9" y="17" width="18" height="3" rx="1" fill="#f5b841" />
+      <rect x="-2" y="20" width="4" height="10" fill="#e63956" />
+    </g>
+    <circle cx="0" cy="0" r="5" fill="#05060b" stroke="#ffe28a" stroke-width="1.3" />
+    <circle cx="0" cy="0" r="2.2" fill="#ff7a92">
+      <animate attributeName="r" values="1.8;3.2;1.8" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Orbiting astral mote -->
+  <g>
+    <circle cx="841.0" cy="120.0" r="3" fill="#4de8d4" />
+    <animateTransform attributeName="transform" type="rotate" from="0 781.0 120.0" to="360 781.0 120.0" dur="8s" repeatCount="indefinite" />
+  </g>
+</svg>

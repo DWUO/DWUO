@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 204" width="432" height="204" role="img" aria-label="sahayak project card">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pulse { animation: p 2.6s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="430" height="202" rx="10" fill="#0f131d" stroke="#232938" stroke-width="1.2" />
+  <rect x="22" y="1" width="44" height="2.5" rx="1.2" fill="#e63956" />
+  <circle cx="11.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="11.0" cy="193.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="193.0" r="1.8" fill="#f5b841" opacity="0.65" />
+
+  <!-- Header -->
+  <circle cx="26" cy="27" r="3.2" fill="#4de8d4" class="pulse" />
+  <text x="36" y="30.5" class="mono" font-size="10.5" fill="#938c80" letter-spacing="1.1">04 // LIVE DEPLOY</text>
+  <text x="272" y="30.5" text-anchor="end" class="mono" font-size="10.5" fill="#f5b841">★ 0</text>
+
+  <!-- Title & Description -->
+  <text x="22" y="62" class="sans" font-size="20" font-weight="700" fill="#ede6d8">sahayak</text>
+  <text x="22" y="86" class="sans" font-size="12.5" fill="#938c80">
+    <tspan x="22" dy="0">Full-stack Sahayak platform</tspan>
+<tspan x="22" dy="16">powered by React, SQL &amp;</tspan>
+<tspan x="22" dy="16">Supabase.</tspan>
+  </text>
+
+  <!-- Stack tags -->
+  <text x="22" y="162" class="mono" font-size="10" fill="#f5b841" opacity="0.9">React · Supabase · SQL</text>
+
+  <!-- Footer -->
+  <circle cx="26" cy="184" r="4" fill="#f1e05a" />
+  <text x="36" y="187.5" class="mono" font-size="10.5" fill="#ede6d8" opacity="0.85">JavaScript</text>
+  <text x="272" y="187.5" text-anchor="end" class="mono" font-size="10.5" fill="#ff7a92">live ↗</text>
+
+  <!-- Framed miniature Space/Magic viewport -->
+  <rect x="286" y="47.0" width="128" height="118" rx="6" fill="#05060b" stroke="#592638" stroke-width="1" />
+  
+    <circle cx="350.0" cy="106.0" r="34" fill="none" stroke="#4de8d4" stroke-width="1.3" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 350.0 106.0" to="360 350.0 106.0" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="350.0" cy="106.0" r="24" fill="none" stroke="#ff7a92" stroke-width="1.5" stroke-dasharray="6 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 350.0 106.0" to="0 350.0 106.0" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="350.0" cy="106.0" r="12" fill="#f5b841" opacity="0.25">
+      <animate attributeName="r" values="9;14;9" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="350.0" cy="106.0" r="4.5" fill="#ffe28a" />
+</svg>

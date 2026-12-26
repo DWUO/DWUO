@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 204" width="432" height="204" role="img" aria-label="Web-dev project card">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pulse { animation: p 2.6s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="430" height="202" rx="10" fill="#0f131d" stroke="#232938" stroke-width="1.2" />
+  <rect x="22" y="1" width="44" height="2.5" rx="1.2" fill="#e63956" />
+  <circle cx="11.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="11.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="11.0" cy="193.0" r="1.8" fill="#f5b841" opacity="0.65" />
+<circle cx="421.0" cy="193.0" r="1.8" fill="#f5b841" opacity="0.65" />
+
+  <!-- Header -->
+  <circle cx="26" cy="27" r="3.2" fill="#4de8d4" class="pulse" />
+  <text x="36" y="30.5" class="mono" font-size="10.5" fill="#938c80" letter-spacing="1.1">03 // FRONTEND CRAFT</text>
+  <text x="272" y="30.5" text-anchor="end" class="mono" font-size="10.5" fill="#f5b841">★ 0</text>
+
+  <!-- Title & Description -->
+  <text x="22" y="62" class="sans" font-size="20" font-weight="700" fill="#ede6d8">Web-dev</text>
+  <text x="22" y="86" class="sans" font-size="12.5" fill="#938c80">
+    <tspan x="22" dy="0">Interactive web builds, UI</tspan>
+<tspan x="22" dy="16">clones &amp; responsive semantic</tspan>
+<tspan x="22" dy="16">HTML/CSS experiments.</tspan>
+  </text>
+
+  <!-- Stack tags -->
+  <text x="22" y="162" class="mono" font-size="10" fill="#f5b841" opacity="0.9">HTML · CSS · JavaScript</text>
+
+  <!-- Footer -->
+  <circle cx="26" cy="184" r="4" fill="#e34c26" />
+  <text x="36" y="187.5" class="mono" font-size="10.5" fill="#ede6d8" opacity="0.85">HTML</text>
+  <text x="272" y="187.5" text-anchor="end" class="mono" font-size="10.5" fill="#ff7a92">repo ↗</text>
+
+  <!-- Framed miniature Space/Magic viewport -->
+  <rect x="286" y="47.0" width="128" height="118" rx="6" fill="#05060b" stroke="#592638" stroke-width="1" />
+  <line x1="316.0" y1="84.0" x2="340.0" y2="76.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="340.0" y1="76.0" x2="372.0" y2="92.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="372.0" y1="92.0" x2="386.0" y2="118.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="386.0" y1="118.0" x2="354.0" y2="132.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="354.0" y1="132.0" x2="322.0" y2="120.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="322.0" y1="120.0" x2="316.0" y2="84.0" stroke="#f5b841" stroke-width="1" opacity="0.45" />
+<line x1="316.0" y1="84.0" x2="386.0" y2="118.0" stroke="#4de8d4" stroke-width="0.9" opacity="0.35" />
+<circle cx="316.0" cy="84.0" r="3.2" fill="#ff7a92"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="0.0s" repeatCount="indefinite" /></circle>
+<circle cx="340.0" cy="76.0" r="3.2" fill="#4de8d4"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="0.4s" repeatCount="indefinite" /></circle>
+<circle cx="372.0" cy="92.0" r="3.2" fill="#ff7a92"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="0.8s" repeatCount="indefinite" /></circle>
+<circle cx="386.0" cy="118.0" r="3.2" fill="#4de8d4"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="1.2s" repeatCount="indefinite" /></circle>
+<circle cx="354.0" cy="132.0" r="3.2" fill="#ff7a92"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="1.6s" repeatCount="indefinite" /></circle>
+<circle cx="322.0" cy="120.0" r="3.2" fill="#4de8d4"><animate attributeName="r" values="2.5;4.2;2.5" dur="2.8s" begin="2.0s" repeatCount="indefinite" /></circle>
+</svg>
