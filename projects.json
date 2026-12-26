@@ -44,14 +44,14 @@
     },
     {
       "index": "04",
-      "tag": "LIVE DEPLOY",
-      "repo": "DWUO/sahayak",
-      "title": "sahayak",
-      "description": "Full-stack Sahayak platform powered by React, SQL & Supabase.",
-      "stack": ["React", "Supabase", "SQL"],
-      "language": "JavaScript",
-      "lang_color": "#f1e05a",
-      "url": "https://sahayak-neon-six.vercel.app/",
+      "tag": "LIVE PORTFOLIO",
+      "repo": "DWUO/DWUO",
+      "title": "Portfolio",
+      "description": "Personal responsive portfolio website hosted live from this repository.",
+      "stack": ["HTML5", "CSS3", "Responsive"],
+      "language": "HTML",
+      "lang_color": "#e34c26",
+      "url": "https://dwuo.github.io/DWUO/",
       "link_label": "live ↗",
       "motif": "portal"
     }

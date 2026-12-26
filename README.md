@@ -35,10 +35,10 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://sahayak-neon-six.vercel.app/">
+      <a href="https://dwuo.github.io/DWUO/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/project-04-dark.svg" />
-          <img src="assets/project-04-light.svg" alt="sahayak" width="432" />
+          <img src="assets/project-04-light.svg" alt="Portfolio" width="432" />
         </picture>
       </a>
     </td>
@@ -67,19 +67,11 @@
   </picture>
 </p>
 
-## Featured Projects
-
-- **[DeveloperPortfolio ](https://github.com/DWUO/DeveloperPortfolio)** ([Live Site](https://dwuo.github.io/DeveloperPortfolio/)) — Linux system profile, Bash automation (`sysinfo.sh`, `backup.sh`), REST API interaction, ATS technical resume, 6-semester learning roadmap, and GitHub Pages site
-- **[Developer Portfolio ](https://github.com/DWUO/DeveloperPortfolio/)** ([Live Site]((https://dwuo.github.io/DeveloperPortfolio/))) — Portfolio index, Python GitHub REST API CLI, unit tests, and progress tracker
-- **[Sahayak](https://github.com/DWUO/sahayak)** — Campus health and security shield web application built with React, HTML, CSS, JavaScript, SQL, and Supabase
-- **[YouTube Clone](https://github.com/DWUO/Web-dev/tree/main/html%20css/YouTube-clone)** — Static YouTube homepage UI built with semantic HTML and CSS
-
-## Currently Working On
-
-- Semester 1 coursework (Python, HTML, CSS, CS Fundamentals) and daily problem-solving on HackerRank and LeetCode
-
-## Connect With Me
-
-- **Portfolio Website:** https://dwuo.github.io/DeveloperPortfolio/
-- **LinkedIn:** https://www.linkedin.com/in/anmol-trivedi-ai/
-- **Email:** anmol.trivedi.ai@gmail.com
+<p align="center">
+  <a href="https://github.com/DWUO">github</a> ·
+  <a href="https://dwuo.github.io/DWUO/">portfolio live</a> ·
+  <a href="https://www.linkedin.com/in/anmol-trivedi-ai/">linkedin</a> ·
+  <a href="https://leetcode.com/u/dwuo/">leetcode</a> ·
+  <a href="https://www.hackerrank.com/profile/anmol_trivedi_ai">hackerrank</a> ·
+  <a href="mailto:anmol.trivedi.ai@gmail.com">email</a>
+</p>
