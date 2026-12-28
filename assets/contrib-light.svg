@@ -18,7 +18,7 @@
   <!-- Header -->
   <circle cx="26" cy="27" r="3.2" fill="#167a6c" class="pulse" />
   <text x="36" y="30.5" class="mono" font-size="10.5" fill="#665d52" letter-spacing="1.1">07 // ASTRAL CONTRIBUTION DIORAMA</text>
-  <text x="858" y="30.5" text-anchor="end" class="mono" font-size="10.5" fill="#b87614">48 CONTRIBUTIONS · LAST 52 WEEKS · LIVE SYNC</text>
+  <text x="858" y="30.5" text-anchor="end" class="mono" font-size="10.5" fill="#b87614">47 CONTRIBUTIONS · LAST 52 WEEKS · LIVE SYNC</text>
 
   <!-- Upper astral ridge & wormhole portals -->
   <line x1="36" y1="91" x2="844" y2="91" stroke="#c79aa3" stroke-width="1.2" stroke-dasharray="6 4" />
